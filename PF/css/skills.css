@@ -1,0 +1,101 @@
+
+.skills{
+    padding:36px 0
+}
+.skills-card{
+    background:var(--card);
+    border-radius:12px;
+    padding:20px;
+    position:relative;
+}
+.skills-badge{
+    display:inline-block;
+    background:rgba(0,0,0,0.35);
+    padding:10px 14px;
+    border-radius:10px;
+    margin-bottom:14px;
+    font-weight:700;
+}
+.carousel-wrap{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.carousel-viewport{
+    overflow:hidden;
+    flex:1
+}
+.carousel-track{
+    display:flex;
+    gap:20px;
+    transition:transform 360ms ease;
+    align-items:center;
+    padding:12px
+}
+.skill-item{
+    flex:0 0 140px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.skill-icon{
+    width:110px;
+    height:110px;
+    border-radius:8px;
+    ;background:rgba(255,255,255,0.06);
+    display:flex;align-items:center;
+    justify-content:center;
+    font-weight:700;
+    color:#fff;
+}
+.carousel-btn{
+    
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    color:#fff;
+    padding:8px 12px;
+    border-radius:8px;
+    cursor:pointer
+}
+
+@media (min-width:1000px){
+    .skill-item{flex:0 0 180px}
+    .skill-icon{width:150px;height:150px}
+}
+
+.skill-item.active .skill-icon{
+    transform:scale(1.08);
+    box-shadow:0 22px 36px rgba(0,0,0,0.45);
+}
+.skill-item:not(.active) .skill-icon{
+    opacity:0.95;
+}
+
+
+.carousel-indicators{
+    display:flex;
+    gap:8px;
+    justify-content:center;
+    margin-top:16px;
+}
+.carousel-indicators button{
+    width:10px;
+    height:10px;
+    background:rgba(255,255,255,0.2);
+    border-radius:50%;
+    border:none
+}
+.carousel-indicators button.active{
+    background:#fff
+}
+
+
+.skill-text {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1e88e5;
+    text-align: center;
+    user-select: none;
+    letter-spacing: 1px;
+    font-family: Arial, sans-serif;
+}
